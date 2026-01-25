@@ -74,7 +74,6 @@ vous pouvez utiliser les mécanismes proposés par GitHub
 (issues, commentaires ou pull requests, selon le contexte).
 
 ## Licence
-## Licence
 Sauf mention contraire :
 - les contenus sont sous licence CC BY-NC-SA 4.0
 - le code source éventuellement présent peut être publié sous licence MIT
