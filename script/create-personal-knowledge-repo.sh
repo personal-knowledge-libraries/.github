@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''# Script de création d'un repository thématique
+# Script de création d'un repository thématique
 
 ## Présentation
 
@@ -382,7 +380,4 @@ D'autres scripts pourront être ajoutés progressivement :
 | `check-repository.sh` | Vérification de la conformité d'un repository avec le template |
 
 L'objectif à terme est de disposer d'un ensemble d'outils communs permettant de maintenir une organisation cohérente, évolutive et automatisable de toutes les bibliothèques de connaissances.
-'''
-path = Path("/mnt/data/script-creation-repository-personal-knowledge.md")
-path.write_text(content, encoding="utf-8")
-print(path, path.stat().st_size)
+
